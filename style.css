@@ -344,7 +344,7 @@ footer {
     }
     .chapter .info p {
         font-size: 14px;
-        background-color: rgb(64, 16, 13);
+        background-color: rgb(64, 16, 13) !important;
     }
     .info button {
         background-color: rgb(64, 16, 13);

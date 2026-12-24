@@ -344,6 +344,7 @@ footer {
     }
     .info p {
         font-size: 14px;
+        background-color: rgb(64, 16, 13);
     }
     .info button {
         background-color: rgb(64, 16, 13);
